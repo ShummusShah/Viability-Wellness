@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About VitaCore Wellness — our coaching philosophy, values, and approach to sustainable weight management." />
+  <title>About | Viability Wellness</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">V</span>
+        <span>Viability Wellness</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="products.html">Programs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="products.html" class="btn btn-primary">Start Today</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>About Viability Wellness</h1>
+      <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; About</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="hero-inner" style="grid-template-columns: 1fr;">
+        <div>
+          <h2>Sustainable weight management, built on real coaching.</h2>
+          <p style="margin-top:1rem;">
+            Viability Wellness was started by a team of nutrition coaches and
+            trainers who were tired of watching clients lose weight on crash diets
+            only to gain it back in months. We built our 8-week and 16-week
+            programs around a single idea: results only matter if they last.
+          </p>
+          <p style="margin-top:1rem;">
+            That means fewer rigid meal plans, more coaching on real life — work
+            stress, social events, sleep, travel — and nutrition that you can
+            actually maintain beyond the program.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">What we stand for</h2>
+      <p class="section-subtitle">The principles behind every program we run.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="icon">&#10003;</div>
+          <h3>Evidence over trends</h3>
+          <p>We lean on proven nutrition and behavior science, not whatever's trending on social media.</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#10003;</div>
+          <h3>Coaching over content</h3>
+          <p>Apps and PDFs don't change lives — real coaches who adjust your plan week to week do.</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#10003;</div>
+          <h3>Long-term over fast</h3>
+          <p>We'd rather you lose weight more gradually and actually keep it than hit a fast number you can't hold.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Our approach</h2>
+      <p class="section-subtitle">Three things we refuse to compromise on.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Personalization</h3>
+          <p>Your plan is built around your life, preferences, and schedule — not a one-size template.</p>
+        </div>
+        <div class="card">
+          <h3>Accountability</h3>
+          <p>Scheduled coaching calls keep you consistent when motivation fades.</p>
+        </div>
+        <div class="card">
+          <h3>Maintenance</h3>
+          <p>Every program ends with a written plan for keeping results after you graduate.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Ready to do this the right way?</h2>
+        <p>Pick a program that fits your goals and timeline.</p>
+        <a href="products.html" class="btn btn-primary">Browse Programs</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="color:#fff;">
+          <span class="brand-mark">V</span>
+          <span>Viability Wellness</span>
+        </div>
+        <p style="margin-top:0.75rem; color:#cfd8d3;">
+          Guided weight management programs built around coaching, nutrition, and
+          habits you can actually sustain.
+        </p>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="8-week-plan.html">8-Week Plan</a></li>
+          <li><a href="16-week-plan.html">16-Week Plan</a></li>
+          <li><a href="products.html">Compare Plans</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      &copy; <span id="year"></span> Viability Wellness. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const menu = document.getElementById('navMenu');
+    toggle.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Viability Wellness — enroll in a program, book a free consult, or ask us a question." />
+  <title>Contact | Viability Wellness</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">V</span>
+        <span>Viability Wellness</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Programs</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="products.html" class="btn btn-primary">Start Today</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Get in Touch</h1>
+      <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Contact</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="info-grid">
+      </div>
+
+      <h2 class="section-title">Enroll or book a free consult</h2>
+      <p class="section-subtitle">
+        Tell us a little about your goals and timeline. We'll reach out within
+        one business day to schedule your intake or consult call.
+      </p>
+
+      <form class="form" action="#" method="post" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div>
+            <label for="firstName">First name</label>
+            <input id="firstName" name="firstName" type="text" required />
+          </div>
+          <div>
+            <label for="lastName">Last name</label>
+            <input id="lastName" name="lastName" type="text" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div>
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div>
+            <label for="program">Program of interest</label>
+            <select id="program" name="program" required>
+              <option value="">Select one</option>
+              <option>8-Week Jumpstart Plan</option>
+              <option>16-Week Transformation Plan</option>
+              <option>Not sure — book a consult</option>
+            </select>
+          </div>
+          <div>
+            <label for="startTiming">Ideal start timing</label>
+            <select id="startTiming" name="startTiming">
+              <option value="">Select one</option>
+              <option>As soon as possible</option>
+              <option>Within 2 weeks</option>
+              <option>Within a month</option>
+              <option>Just exploring</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="goal">What's your primary goal?</label>
+          <textarea id="goal" name="goal" placeholder="For example: I'd like to lose 20 lbs before summer, or rebuild habits after a stressful year."></textarea>
+        </div>
+
+        <div>
+          <button type="submit" class="btn btn-primary">Send Request</button>
+        </div>
+
+        <p id="formStatus" class="text-center" style="color: var(--color-primary); display:none;">
+          Thanks — we'll be in touch within one business day.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="color:#fff;">
+          <span class="brand-mark">V</span>
+          <span>Viability Wellness</span>
+        </div>
+        <p style="margin-top:0.75rem; color:#cfd8d3;">
+          Guided weight management programs built around coaching, nutrition, and
+          habits you can actually sustain.
+        </p>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="8-week-plan.html">8-Week Plan</a></li>
+          <li><a href="16-week-plan.html">16-Week Plan</a></li>
+          <li><a href="products.html">Compare Plans</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      &copy; <span id="year"></span> Viability Wellness. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const menu = document.getElementById('navMenu');
+    toggle.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('formStatus').style.display = 'block';
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
